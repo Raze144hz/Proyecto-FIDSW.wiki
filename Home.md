@@ -30,7 +30,7 @@ Soy una persona creativa, responsable y tranquila, con una actitud positiva haci
 En mi tiempo libre disfruto dibujar, jugar videojuegos y practicar deportes.
 
 
-Juan Sebastian Martínez Gómez
+Integrante #4 Juan Sebastian Martínez Gómez
 
 
 <img width="450" height="600" alt="Sebastian" src="https://github.com/user-attachments/assets/d95e9851-9089-4f2f-86e6-fe48bf1ad016" />
