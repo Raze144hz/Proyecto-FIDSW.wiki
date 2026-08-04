@@ -6,8 +6,10 @@ Integrante #1 David Esteban Álvarez Rodriguez
 <img width="450" height="600" alt="Esteban" src="https://github.com/user-attachments/assets/bc119b79-afff-477c-ba20-a50a852f5192" />
 
 
-Soy un joven inquieto, que le gusta aprender de cosas nuevas, además soy creativo y dedicado, me gusta la fotografía, el baloncesto, el skate, los videojuegos y las motos. 
-Soy un muy buen oyente, por lo que sé obedecer instrucciones y realizarlas de la mejor manera posible.
+
+Soy un joven inquieto, que le gusta aprender de cosas nuevas, y que constantemente está tratando de crear cosas innovadoras. Soy creativo, dedicado y le pongo mi 100% de mi esfuerzo a las cosas que me gustan. Llevo 2 años, aproximadamente, aprendiendo muchos conceptos acerca de la ingeniería de sistemas y la ingeniería de software. Al principio inicié con Python y con el tiempo fui conociendo otros lenguajes de programación, cómo lo son C++, Java, SQL y demás. Mi tío me ayudó mucho programando con Python, ya que el también estudió ingeniería de sistemas. 
+
+Me gusta mucho la fotografía, el baloncesto, el skate, los videojuegos y las motos, Mi moto soñada es la Suzuki Hayabusa. Soy un muy buen oyente, por lo que sé obedecer instrucciones y realizarlas de la mejor manera posible. Trato de crear y mantener un buen ambiente en los equipos de trabajo en los que he estado. Siempre trato de poner las prioridades y preocupaciones por encima de las mías y trato de brindar toda la ayuda posible por parte mía al equipo.
 
 Integrante #2 David Andres Galindo Rojas
 
@@ -15,7 +17,7 @@ Integrante #2 David Andres Galindo Rojas
 <img width="450" height="600" alt="Professional photo" src="https://github.com/user-attachments/assets/a9434d85-fa88-4505-9b01-d37b8ed7fc86" />
 
 
-Soy extrovertido, junto con muchas ganas de aprender y de relacionarme con los demás, en mis tiempos libres me gusta mucho jugar videojuegos, programar y jugar futsala.
+Soy extrovertido, junto con muchas ganas de aprender y de relacionarme con los demás, en mis tiempos libres me gusta mucho jugar videojuegos, programar y jugar futsala. Durante mi estadía en la universidad he desarrollado diferentes habilidades fundamentales para mi proceso, junto con la oportunidad de unirme a diferentes grupos sociales como le seria el semillero de robótica y el equipo de la facultad de ingeniería de futbol sala.
 
 Integrante #3 Miguel Ángel Gómez López
 
