@@ -34,4 +34,8 @@ Juan Sebastian Martínez Gómez
 <img width="450" height="600" alt="Sebastian" src="https://github.com/user-attachments/assets/d95e9851-9089-4f2f-86e6-fe48bf1ad016" />
 
 
-soy  curioso, exigente, determinado y muy enfocado en mejorar, me gusta hacer las cosas bien, aprender y obtener resultados, además, soy un amante de los animales, me considero bastante espontáneo y directo.
+Soy una persona curiosa, exigente, determinada y muy enfocada en mejorar constantemente. Me gusta hacer las cosas bien, aprender de cada experiencia y esforzarme por obtener buenos resultados en todo lo que me propongo. Siempre busco nuevos retos que me permitan crecer tanto personal como profesionalmente.
+
+También me considero una persona espontánea, directa y sincera. Me gusta expresar lo que pienso de manera clara y valorar la honestidad en las personas que me rodean, soy alguien que no se conforma fácilmente y que, cuando tiene una meta, trabaja con disciplina y constancia para alcanzarla.
+
+Además, soy un gran amante de los animales, ya que siento un cariño y una conexión especial con ellos. Me gusta disfrutar de momentos sencillos, compartir con las personas que aprecio y vivir nuevas experiencias. En general, me considero una persona con muchas ganas de aprender, crecer, superar mis propios límites y seguir construyendo la mejor versión de mí mismo.
