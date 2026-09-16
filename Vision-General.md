@@ -5,6 +5,7 @@ El objetivo principal de este proyecto es desarrollar un sistema de información
 
 ## 💼 Modelo de Negocio (Canvas)
 
+<img width="867" height="654" alt="image" src="https://github.com/user-attachments/assets/1ca739ba-8904-473b-8fc0-27162a1c4d1b" />
 
 ## 📝 Requisitos Generales
 El sistema debe cumplir con el siguiente ciclo de vida:
