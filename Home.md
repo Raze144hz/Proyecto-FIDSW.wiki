@@ -1,5 +1,21 @@
 Welcome to the Proyecto-FIDSW wiki!
 
+# 🏛️ Wiki del Sistema de Gestión de Planes de Acción
+
+¡Bienvenidos a la documentación oficial del proyecto! 
+
+Esta Wiki centraliza toda la información técnica, de negocio y de gestión de nuestro **Sistema de Información**, orientado a la formulación, seguimiento, cargue documental y generación de reportes de los planes de acción por procesos institucionales.
+
+### 📌 Navegación Rápida
+Utiliza el menú lateral derecho para navegar por las diferentes secciones:
+* **[Visión General](Vision-General):** Integrantes del proyecto, Objetivos del sistema y modelo de negocio (Canvas).
+* **[Arquitectura](Arquitectura):** Patrones de diseño, tecnologías y estructura del repositorio.
+* **[Componentes](Componentes):** Desglose de los módulos principales del software.
+* **[Diagramas](Diagramas):** Recursos gráficos, WBS y organigrama del equipo.
+
+---
+*Desarrollado para la clase de Ingeniería de Software - Pontificia Universidad Javeriana.*
+
 Integrante #1 David Esteban Álvarez Rodriguez
 
 
