@@ -1,0 +1,14 @@
+# 👁️ Visión General del Proyecto
+
+## 🎯 Propósito del Sistema
+El objetivo principal de este proyecto es desarrollar un sistema de información web que permita centralizar y optimizar la administración de los planes de acción de la institución. Pasaremos de una gestión manual a un ecosistema digital que garantice el cumplimiento de las metas institucionales.
+
+## 💼 Modelo de Negocio (Canvas)
+
+
+## 📝 Requisitos Generales
+El sistema debe cumplir con el siguiente ciclo de vida:
+1. **Formulación:** Creación de planes con responsables y fechas.
+2. **Seguimiento:** Control de avance y auditoría de modificaciones.
+3. **Documentación:** Cargue de evidencias por cada actividad.
+4. **Cierre y Reportes:** Generación de informes de cumplimiento.
