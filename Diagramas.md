@@ -9,7 +9,7 @@ En esta sección se documentan los diagramas estructurales, de comportamiento y 
 
 ## 🧩 Work Breakdown Structure (WBS) / Feature Model
 
-<img width="1050" height="313" alt="wbs_proyecto_fidsw" src="https://github.com/user-attachments/assets/9a00a510-3c4f-46a8-b93d-23a0bd387f58" />
+<img width="1050" height="500" alt="wbs_proyecto_fidsw" src="https://github.com/user-attachments/assets/9a00a510-3c4f-46a8-b93d-23a0bd387f58" />
 
 ## 🏗️ Diagrama de Arquitectura
 > **Nota:** *Imagen pendiente por diseñar (Líder Técnico).*
